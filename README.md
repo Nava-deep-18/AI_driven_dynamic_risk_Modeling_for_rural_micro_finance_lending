@@ -4,7 +4,7 @@
 
 **A Deterministic Financial Evaluation System augmented by Explainable AI (XAI)**
 
-[![Live Demo](https://img.shields.io/badge/Live%20App-Vercel-d4ff70?style=for-the-badge&logo=vercel&logoColor=black)](https://dual-mode-ai-lending-system.vercel.app/)
+[![Live Demo](https://img.shields.io/badge/Live%20App-Vercel-d4ff70?style=for-the-badge&logo=vercel&logoColor=black)](https://dual-mode-ai-lending-system-6ft4y0bro.vercel.app)
 [![FastAPI](https://img.shields.io/badge/Powered%20by-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![React](https://img.shields.io/badge/Frontend-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://reactjs.org/)
 [![XGBoost](https://img.shields.io/badge/ML-XGBoost-blue?style=for-the-badge)](https://xgboost.readthedocs.io/)
